@@ -31,7 +31,7 @@ const Hero = () => (
     className="min-h-screen flex flex-col items-center justify-center text-center px-4"
   >
     <div className="w-24 h-24 rounded-full bg-purple-500/20 flex items-center justify-center mb-6">
-      <img src="/me.png" alt="Profile Picture" className="w-full h-full object-cover rounded-full" />
+      <img src="/Chauhan-Hitesh/me.png" alt="Profile Picture" className="w-full h-full object-cover rounded-full" />
     </div>
 
     <h1 className="text-4xl md:text-6xl font-bold tracking-tight leading-tight max-w-3xl">
@@ -52,7 +52,7 @@ const Hero = () => (
         Hire Me
       </a>
       <button className="bg-green-500/20 text-green-400 px-5 py-2 rounded-full text-sm border border-green-500/30">
-        ● Available for work
+        ● Available for work.
       </button>
     </div>
   </motion.section>
@@ -123,7 +123,7 @@ const Projects = () => (
             "Developed dashboard + flow builder (React)",
           ],
           link: "https://verifiedwhatsapp.admarksolution.com/",
-          image: "/dashboard.png"
+          image: "/Chauhan-Hitesh/dashboard.png"
         },
         {
           title: "Verified WA - Mobile App",
@@ -135,7 +135,7 @@ const Projects = () => (
             "Improved user engagement & retention",
           ],
           link: "https://play.google.com/store/apps/details?id=com.admark.verifiedwa&pcampaignid=web_share",
-          image: "/wa-app.png"
+          image: "/Chauhan-Hitesh/wa-app.png"
         },
         {
           title: "Admark CRM",
@@ -146,7 +146,7 @@ const Projects = () => (
             "Designed call tracking + analytics dashboard",
           ],
           link: "https://crm.admarksolution.com/",
-          image: "/crm-dashboard.png"
+          image: "/Chauhan-Hitesh/crm-dashboard.png"
         },
         {
           title: "CRM Mobile App",
@@ -157,7 +157,7 @@ const Projects = () => (
             "Real-time tracking (calls, GPS, screen)",
           ],
           link: "https://crm.admarksolution.com/",
-          image: "/crm-app.png"
+          image: "/Chauhan-Hitesh/crm-app.png"
         }
       ].map((project, i) => (
         <motion.div key={i} variants={fadeInScale} className="rounded-2xl bg-white/5 border border-white/10 p-5 flex flex-col hover:shadow-[0_0_30px_rgba(168,85,247,0.4)]">
@@ -279,7 +279,7 @@ export default function Portfolio() {
         muted
         className="fixed inset-0 w-full h-full object-cover -z-10"
       >
-        <source src="/4514641-hd_1920_1080_30fps.mp4" type="video/mp4" />
+        <source src="/Chauhan-Hitesh/4514641-hd_1920_1080_30fps.mp4" type="video/mp4" />
       </video>
 
       {/* Dark Overlay for Text Readability */}
