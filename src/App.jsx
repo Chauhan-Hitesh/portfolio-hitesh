@@ -77,7 +77,7 @@ const Tech = () => (
         { title: "Backend", items: ["Node.js","Express","FastAPI"] },
         { title: "Database", items: ["MongoDB","PostgreSQL","Redis"] },
         { title: "Deployment", items: ["Docker","Kubernetes","ArgoCD","GitOps","Portainer","Helm"] },
-        { title: "Tools", items: ["Grafana","Prometheus","Loki","Nginx","Blender API","Git API"] },
+        { title: "Tools", items: ["Grafana","Prometheus","Loki","Nginx","Git API"] },
         { title: "Integrations", items: ["TeleCRM","Shopify","Calendly","Google","GenAI","Tally","WordPress"] }
       ].map((section, i) => (
         <motion.div key={i} variants={fadeInUp} className="mb-12">
